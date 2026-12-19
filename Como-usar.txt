@@ -1,0 +1,69 @@
+COMPROVANTES DE CLIENTES — versão 1.3
+
+INSTALAÇÃO
+1. Abra Instalar-Comprovantes.exe no Windows 10.
+2. Clique em “Instalar e abrir”. Não é necessário ser administrador.
+3. Nas próximas vezes, abra pelo atalho “Comprovantes de clientes”.
+
+ATUALIZAÇÃO
+Se já usa a versão anterior, feche o programa e execute este instalador.
+A atualização preserva o histórico. Não é necessário desinstalar antes.
+
+O instalador é próprio e não possui assinatura digital comercial. O Windows
+poderá exibir um aviso de editor desconhecido.
+
+USO
+Preencha “Nome do cliente ou empresa”: pode ser uma pessoa ou uma empresa.
+Esse é o único nome necessário. Os demais campos são opcionais.
+Clique em Copiar código para gerar, salvar e copiar o código, mesmo antes de
+imprimir. Use Ctrl+V para colar em uma mensagem ou em outro sistema.
+O código também aparece em um campo selecionável para usar Ctrl+C.
+O código e o nome do cliente aparecem em tamanho maior e em negrito na tela
+e nas duas vias impressas. O código fica em uma caixa de destaque no papel.
+Clique em Imprimir, selecione a impressora e confirme.
+Use papel A4, orientação retrato e uma página por folha nas propriedades
+da impressora. Cada página já contém duas vias iguais, com linha de corte.
+Não é necessário configurar duas cópias para obter as duas vias.
+Campos opcionais vazios não são impressos.
+Visualizar abre a prévia; para escolher a impressora, feche a prévia e use Imprimir.
+A prévia também requer uma impressora instalada, incluindo Microsoft Print to PDF.
+
+CÓDIGOS E HISTÓRICO
+O código é gerado automaticamente com 5 caracteres, misturando letras e
+números, como K7M4P. Não é sequencial e não usa 0, 1, I ou O.
+O programa verifica se o código já existe no histórico deste computador.
+As duas vias usam o mesmo código. Comprovantes antigos mantêm seus códigos.
+Computadores com históricos separados podem gerar códigos iguais.
+Copiar código, Imprimir ou Visualizar salva o cadastro.
+Copiar novamente ou imprimir sem editar mantém o mesmo código.
+Cancelar a impressão não apaga o cadastro salvo.
+Para reimprimir, busque no histórico e clique em Abrir selecionado.
+Reimprimir sem alterar os dados mantém o código. Alterações geram outro
+comprovante e preservam o anterior no histórico.
+Clique em Novo para iniciar outro atendimento.
+
+DADOS E CÓPIAS DE SEGURANÇA
+O programa funciona sem internet. Os cadastros ficam no perfil do usuário
+do Windows neste computador, sem compartilhamento automático entre máquinas.
+Use Salvar cópia do histórico para guardar uma cópia XML em local seguro.
+O arquivo principal fica em:
+%LOCALAPPDATA%\ComprovantesCliente\historico.xml
+Há também uma cópia automática da versão anterior: historico.xml.bak.
+Para restaurar uma cópia: feche o programa, preserve o arquivo atual em outro
+local e copie o XML desejado para essa pasta com o nome historico.xml.
+Os arquivos contêm os dados dos clientes em texto; guarde-os com cuidado.
+
+DESINSTALAÇÃO
+Feche o programa. Em Configurações do Windows > Aplicativos, procure
+Comprovantes de clientes e escolha Desinstalar. O histórico será mantido.
+
+COMPATIBILIDADE E VERIFICAÇÃO
+Aplicativo Windows Forms, .NET Framework 4.x, compatível com Windows 10.
+Usa os drivers das impressoras instaladas no Windows.
+Testados: gravação e leitura de dados, campos opcionais, campo único de nome,
+valor enviado à cópia, cópias repetidas sem duplicação, códigos de reimpressão,
+compatibilidade com histórico anterior, busca e renderização A4 com duas vias.
+Também testados: 2.000 códigos curtos únicos, formato misto e preservação dos
+códigos depois de fechar e reabrir o programa.
+A instalação no computador de destino e a impressão física precisam ser
+conferidas com suas impressoras. Não foi realizado teste físico de impressão.
