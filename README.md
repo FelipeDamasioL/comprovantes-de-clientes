@@ -1,6 +1,6 @@
 # Comprovantes de clientes
 
-Aplicativo para Windows 10 que cadastra clientes, gera códigos de identificação e imprime duas vias em uma folha A4. Versão 0.7. Feito com Windows Forms e .NET Framework 4.x; funciona sem internet.
+Aplicativo para Windows que cadastra clientes, gera códigos de identificação e imprime duas vias em uma folha A4. Versão 0.7. Feito com Windows Forms e .NET Framework 4.x; funciona sem internet.
 
 ## Instalação
 
@@ -20,4 +20,5 @@ csc /nologo /target:winexe /out:Instalar-Comprovantes.exe /r:System.Windows.Form
 O histórico fica localmente em `%LOCALAPPDATA%\ComprovantesCliente\historico.xml`. Os cadastros contêm dados de clientes. Mantenha esse arquivo fora do repositório e faça cópias de segurança com cuidado.
 
 Veja [Como-usar.txt](Como-usar.txt) para instruções completas.
+
 
