@@ -7,8 +7,8 @@ using System.Text;
 using System.Windows.Forms;
 using Microsoft.Win32;
 
-[assembly: AssemblyVersion("1.3.0.0")]
-[assembly: AssemblyFileVersion("1.3.0.0")]
+[assembly: AssemblyVersion("0.7.0.0")]
+[assembly: AssemblyFileVersion("0.7.0.0")]
 
 public static class Setup {
     [STAThread] public static int Main() {
@@ -48,7 +48,7 @@ if (@(Get-ChildItem -LiteralPath $installDir -Force).Count -eq 0) { Remove-Item 
 ";
                 File.WriteAllText(uninstall, script, new UTF8Encoding(true));
                 using (var key = Registry.CurrentUser.CreateSubKey(@"Software\Microsoft\Windows\CurrentVersion\Uninstall\ComprovantesCliente")) {
-                    key.SetValue("DisplayName", "Comprovantes de clientes"); key.SetValue("DisplayVersion", "1.3.0");
+                    key.SetValue("DisplayName", "Comprovantes de clientes"); key.SetValue("DisplayVersion", "0.7");
                     key.SetValue("InstallLocation", folder); key.SetValue("DisplayIcon", exe);
                     string powershell = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.System), @"WindowsPowerShell\v1.0\powershell.exe");
                     key.SetValue("UninstallString", "\"" + powershell + "\" -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File \"" + uninstall + "\"");
@@ -70,3 +70,4 @@ if (@(Get-ChildItem -LiteralPath $installDir -Force).Count -eq 0) { Remove-Item 
         System.Runtime.InteropServices.Marshal.ReleaseComObject(link); System.Runtime.InteropServices.Marshal.ReleaseComObject(shell);
     }
 }
+
