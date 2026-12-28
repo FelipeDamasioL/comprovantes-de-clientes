@@ -1,4 +1,4 @@
-COMPROVANTES DE CLIENTES — versão 1.3
+COMPROVANTES DE CLIENTES — versão 0.7
 
 INSTALAÇÃO
 1. Abra Instalar-Comprovantes.exe no Windows 10.
@@ -67,3 +67,4 @@ Também testados: 2.000 códigos curtos únicos, formato misto e preservação d
 códigos depois de fechar e reabrir o programa.
 A instalação no computador de destino e a impressão física precisam ser
 conferidas com suas impressoras. Não foi realizado teste físico de impressão.
+
