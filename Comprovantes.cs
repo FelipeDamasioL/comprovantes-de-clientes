@@ -11,8 +11,8 @@ using System.Threading;
 using System.Windows.Forms;
 using System.Xml.Serialization;
 
-[assembly: System.Reflection.AssemblyVersion("1.3.0.0")]
-[assembly: System.Reflection.AssemblyFileVersion("1.3.0.0")]
+[assembly: System.Reflection.AssemblyVersion("0.7.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("0.7.0.0")]
 
 [Serializable] public class Receipt {
     public string Code, Client, Phone, Receiver, ReceiverPhone, Notes, Business;
@@ -412,3 +412,4 @@ public static class Program {
         using (var bitmap = new Bitmap(827, 1169)) { bitmap.SetResolution(100, 100); using (var g = Graphics.FromImage(bitmap)) { g.Clear(Color.White); g.PageUnit = GraphicsUnit.Pixel; Paper.Draw(g, new RectangleF(35, 35, 757, 1099), record); } bitmap.Save(Path.Combine(folder, name)); }
     }
 }
+
